@@ -1,0 +1,35 @@
+coffee_name,total_revenue,avg_price,num_transactions
+Latte,28658.3,35.56,806
+Americano with Milk,25269.12,30.67,824
+Cappuccino,18514.14,35.81,517
+Americano,15437.26,26.03,593
+Hot Chocolate,10172.46,36.07,282
+Cocoa,8678.16,35.71,243
+Cortado,7534.86,25.8,292
+Espresso,3187.28,20.97,152
+Americano with milk,1050.0,25.0,42
+Irish whiskey,525.0,25.0,21
+Coffee with Irish whiskey,464.0,29.0,16
+Irish whiskey with milk,405.0,27.0,15
+Double Irish whiskey,336.0,28.0,12
+Chocolate with milk,324.0,27.0,12
+Tea,240.0,15.0,16
+Caramel with Irish whiskey,224.0,28.0,8
+Super chocolate,168.0,28.0,6
+Mochaccino,150.0,30.0,5
+Chocolate with coffee,150.0,30.0,5
+Irish with chocolate,135.0,27.0,5
+Caramel with chocolate,112.0,28.0,4
+Vanilla with Irish whiskey,84.0,28.0,3
+Caramel with milk,75.0,25.0,3
+Double espresso with milk,64.0,32.0,2
+Caramel coffee,56.0,28.0,2
+Double vanilla,47.0,23.5,2
+Hot milkshake,30.0,30.0,1
+Coffee with chocolate,28.0,28.0,1
+Double ristretto,27.0,27.0,1
+Double espresso,27.0,27.0,1
+Vanilla coffee,27.0,27.0,1
+Chocolate,25.0,25.0,1
+Double chocolate,25.0,25.0,1
+Caramel,22.0,22.0,1

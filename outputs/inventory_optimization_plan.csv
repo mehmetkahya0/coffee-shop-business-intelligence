@@ -1,0 +1,35 @@
+coffee_name,total_revenue,total_sales,avg_price,days_sold,daily_avg_sales,revenue_share,cumulative_revenue_share,ABC_category,recommended_daily_stock,weekly_stock_need
+Latte,28658.3,806,35.56,310,2.6,23.4,23.4,A (Kritik),3.9000000000000004,27.300000000000004
+Americano with Milk,25269.12,824,30.67,316,2.61,20.7,44.099999999999994,A (Kritik),3.915,27.405
+Cappuccino,18514.14,517,35.81,265,1.95,15.1,59.199999999999996,A (Kritik),2.925,20.474999999999998
+Americano,15437.26,593,26.03,249,2.38,12.6,71.8,A (Kritik),3.57,24.99
+Hot Chocolate,10172.46,282,36.07,160,1.76,8.3,80.1,B (Önemli),2.64,18.48
+Cocoa,8678.16,243,35.71,141,1.72,7.1,87.19999999999999,B (Önemli),2.58,18.060000000000002
+Cortado,7534.86,292,25.8,173,1.69,6.2,93.39999999999999,B (Önemli),2.535,17.745
+Espresso,3187.28,152,20.97,110,1.38,2.6,95.99999999999999,C (Normal),2.07,14.489999999999998
+Americano with milk,1050.0,42,25.0,26,1.62,0.9,96.89999999999999,C (Normal),2.43,17.01
+Irish whiskey,525.0,21,25.0,15,1.4,0.4,97.3,C (Normal),2.0999999999999996,14.699999999999998
+Coffee with Irish whiskey,464.0,16,29.0,14,1.14,0.4,97.7,C (Normal),1.71,11.969999999999999
+Irish whiskey with milk,405.0,15,27.0,12,1.25,0.3,98.0,C (Normal),1.875,13.125
+Double Irish whiskey,336.0,12,28.0,9,1.33,0.3,98.3,C (Normal),1.995,13.965
+Chocolate with milk,324.0,12,27.0,12,1.0,0.3,98.6,C (Normal),1.5,10.5
+Tea,240.0,16,15.0,11,1.45,0.2,98.8,C (Normal),2.175,15.224999999999998
+Caramel with Irish whiskey,224.0,8,28.0,6,1.33,0.2,99.0,C (Normal),1.995,13.965
+Super chocolate,168.0,6,28.0,6,1.0,0.1,99.1,C (Normal),1.5,10.5
+Mochaccino,150.0,5,30.0,5,1.0,0.1,99.19999999999999,C (Normal),1.5,10.5
+Chocolate with coffee,150.0,5,30.0,4,1.25,0.1,99.29999999999998,C (Normal),1.875,13.125
+Irish with chocolate,135.0,5,27.0,4,1.25,0.1,99.39999999999998,C (Normal),1.875,13.125
+Caramel with chocolate,112.0,4,28.0,4,1.0,0.1,99.49999999999997,C (Normal),1.5,10.5
+Vanilla with Irish whiskey,84.0,3,28.0,3,1.0,0.1,99.59999999999997,C (Normal),1.5,10.5
+Caramel with milk,75.0,3,25.0,3,1.0,0.1,99.69999999999996,C (Normal),1.5,10.5
+Double espresso with milk,64.0,2,32.0,2,1.0,0.1,99.79999999999995,C (Normal),1.5,10.5
+Caramel coffee,56.0,2,28.0,2,1.0,0.0,99.79999999999995,C (Normal),1.5,10.5
+Double vanilla,47.0,2,23.5,2,1.0,0.0,99.79999999999995,C (Normal),1.5,10.5
+Hot milkshake,30.0,1,30.0,1,1.0,0.0,99.79999999999995,C (Normal),1.5,10.5
+Coffee with chocolate,28.0,1,28.0,1,1.0,0.0,99.79999999999995,C (Normal),1.5,10.5
+Double ristretto,27.0,1,27.0,1,1.0,0.0,99.79999999999995,C (Normal),1.5,10.5
+Double espresso,27.0,1,27.0,1,1.0,0.0,99.79999999999995,C (Normal),1.5,10.5
+Vanilla coffee,27.0,1,27.0,1,1.0,0.0,99.79999999999995,C (Normal),1.5,10.5
+Chocolate,25.0,1,25.0,1,1.0,0.0,99.79999999999995,C (Normal),1.5,10.5
+Double chocolate,25.0,1,25.0,1,1.0,0.0,99.79999999999995,C (Normal),1.5,10.5
+Caramel,22.0,1,22.0,1,1.0,0.0,99.79999999999995,C (Normal),1.5,10.5

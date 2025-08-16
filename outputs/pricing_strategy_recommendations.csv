@@ -1,0 +1,35 @@
+coffee_name,avg_price,price_std,min_price,max_price,total_sales,total_revenue,price_coefficient_variation,price_category,revenue_per_sale,profit_score
+Tea,15.0,0.0,15.0,15.0,16,240.0,0.0,Ekonomik,15.0,16.0
+Espresso,20.97,2.21,18.12,33.0,152,3187.28,0.105,Ekonomik,20.97,151.9923700524559
+Caramel,22.0,,22.0,22.0,1,22.0,,Ekonomik,22.0,1.0
+Double vanilla,23.5,4.95,20.0,27.0,2,47.0,0.211,Ekonomik,23.5,2.0
+Caramel with milk,25.0,0.0,25.0,25.0,3,75.0,0.0,Ekonomik,25.0,3.0
+Chocolate,25.0,,25.0,25.0,1,25.0,,Ekonomik,25.0,1.0
+Irish whiskey,25.0,0.0,25.0,25.0,21,525.0,0.0,Ekonomik,25.0,21.0
+Double chocolate,25.0,,25.0,25.0,1,25.0,,Ekonomik,25.0,1.0
+Americano with milk,25.0,0.0,25.0,25.0,42,1050.0,0.0,Ekonomik,25.0,42.0
+Cortado,25.8,2.15,23.02,30.0,292,7534.86,0.083,Orta,25.8,292.0488372093023
+Americano,26.03,1.73,23.02,30.0,593,15437.26,0.066,Orta,26.03,593.0564733000384
+Vanilla coffee,27.0,,27.0,27.0,1,27.0,,Orta,27.0,1.0
+Irish with chocolate,27.0,0.0,27.0,27.0,5,135.0,0.0,Orta,27.0,5.0
+Chocolate with milk,27.0,0.0,27.0,27.0,12,324.0,0.0,Orta,27.0,12.0
+Double ristretto,27.0,,27.0,27.0,1,27.0,,Orta,27.0,1.0
+Double espresso,27.0,,27.0,27.0,1,27.0,,Orta,27.0,1.0
+Irish whiskey with milk,27.0,0.0,27.0,27.0,15,405.0,0.0,Orta,27.0,15.0
+Super chocolate,28.0,0.0,28.0,28.0,6,168.0,0.0,Orta,28.0,6.0
+Double Irish whiskey,28.0,0.0,28.0,28.0,12,336.0,0.0,Orta,28.0,12.0
+Caramel with chocolate,28.0,0.0,28.0,28.0,4,112.0,0.0,Orta,28.0,4.0
+Caramel with Irish whiskey,28.0,0.0,28.0,28.0,8,224.0,0.0,Orta,28.0,8.0
+Caramel coffee,28.0,0.0,28.0,28.0,2,56.0,0.0,Orta,28.0,2.0
+Coffee with chocolate,28.0,,28.0,28.0,1,28.0,,Orta,28.0,1.0
+Vanilla with Irish whiskey,28.0,0.0,28.0,28.0,3,84.0,0.0,Orta,28.0,3.0
+Coffee with Irish whiskey,29.0,0.0,29.0,29.0,16,464.0,0.0,Orta,29.0,16.0
+Chocolate with coffee,30.0,0.0,30.0,30.0,5,150.0,0.0,Orta,30.0,5.0
+Hot milkshake,30.0,,30.0,30.0,1,30.0,,Orta,30.0,1.0
+Mochaccino,30.0,0.0,30.0,30.0,5,150.0,0.0,Orta,30.0,5.0
+Americano with Milk,30.67,1.94,27.92,35.0,824,25269.12,0.063,Orta,30.67,823.9034887512227
+Double espresso with milk,32.0,0.0,32.0,32.0,2,64.0,0.0,Orta,32.0,2.0
+Latte,35.56,1.96,32.82,40.0,806,28658.3,0.055,Premium,35.56,805.9139482564678
+Cocoa,35.71,1.31,32.82,40.0,243,8678.16,0.037,Premium,35.71,243.01764211705404
+Cappuccino,35.81,2.15,30.0,40.0,517,18514.14,0.06,Premium,35.81,517.0103323094107
+Hot Chocolate,36.07,1.53,32.82,40.0,282,10172.46,0.042,Premium,36.07,282.0199611865816
