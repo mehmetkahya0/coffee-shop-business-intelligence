@@ -1,7 +1,7 @@
 # Coffee Sales — Professional Data Science Project
 
 This repository contains a comprehensive data science project analyzing coffee sales data from multiple CSV files. Built for educational purposes and portfolio inclusion with real business problem-solving capabilities.
-
+![Views Counter](https://views-counter.vercel.app/badge?pageId=https%3A%2F%2Fgithub%2Ecom%2Fmehmetkahya0%2Fcoffee-shop-business-intelligence&leftColor=000000&rightColor=0adb3f&type=total&label=VISIT&style=none)
 ## 📊 Project Overview
 
 Analysis of **3,896 coffee transactions** generating **$122,271.58** in revenue across **34 unique products** from March 2024 to March 2025.
